@@ -51,8 +51,8 @@ import {
   ResponsiveContainer,
 } from "recharts";
 
-import MedicineStock from "../components/MedicineStock.jsx";
-import DrugLicence from "../components/DrugLicence.jsx";
+import MedicineStock from "../Components/MedicineStock.jsx";
+import DrugLicence from "../Components/DrugLicence.jsx";
 import ExpiryAlerts from "./ExpiryAlerts.jsx";
 import StoreProfile from "./StoreProfile.jsx";
 
@@ -2120,7 +2120,7 @@ export default function OwnerDashboard({
 // Original inventory logic and demo graph values are preserved.
 // Charts, tooltips, dates, categories and CSV reports are bilingual.
 // Custom medicine and store names require Hindi fields for translation.
-// Child components must implement useLanguage independently.
+// Child Components must implement useLanguage independently.
 // Existing component import paths are preserved.
-// Ensure components/Components folder casing matches your project.
+// Ensure Components/Components folder casing matches your project.
 // Not runtime-tested in your React project.
