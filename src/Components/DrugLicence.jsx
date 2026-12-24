@@ -23,7 +23,7 @@ import {
   Info,
 } from "lucide-react";
 
-import { useLanguage } from "../context/LanguageContext";
+import { useLanguage } from "../context/LanguageContext.jsx";
 
 const STORAGE_KEY = "riya_medical_licence";
 

@@ -28,7 +28,7 @@ import {
   Cell,
 } from "recharts";
 
-import { useLanguage } from "../context/LanguageContext";
+import { useLanguage } from "../context/LanguageContext.jsx";
 
 export default function ExpiryAlerts({
   medicines = [],

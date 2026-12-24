@@ -26,8 +26,8 @@ import {
   Phone,
 } from "lucide-react";
 
-import MedicineModal from "./MedicineModal";
-import { useLanguage } from "../context/LanguageContext";
+import MedicineModal from "./MedicineModal.jsx";
+import { useLanguage } from "../context/LanguageContext.jsx";
 
 // ================= STOCK STATUS =================
 

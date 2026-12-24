@@ -5,16 +5,16 @@ import { useState, useEffect } from "react";
 
 
 
-import { demoMedicines } from "./data/medicines";
-import Hero from "./Components/Hero";
-import Services from "./Components/Services";
-import MedicineStock from "./Components/MedicineStock";
-import DrugLicence from "./Components/DrugLicence";
-import Contact from "./Components/Contact";
-import Footer from "./Components/Footer";
-import OwnerSidebar from "./Components/Ownerdash";
-import Navbar from "./Components/Navbar";
-import OwnerDashboard from "./Components/Ownerdash";
+import { demoMedicines } from "./data/medicines.js";
+import Hero from "./Components/Hero.jsx";
+import Services from "./Components/Services.jsx";
+import MedicineStock from "./Components/MedicineStock.jsx";
+
+import DrugLicence from "./Components/DrugLicence.jsx";
+import Contact from "./Components/Contact.jsx";
+import Footer from "./Components/Footer.jsx";
+import Navbar from "./Components/Navbar.jsx";
+import OwnerDashboard from "./Components/Ownerdash.jsx";
 
 const defaultStore = {
   name: "Riya Medical Store",

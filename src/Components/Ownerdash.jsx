@@ -51,12 +51,12 @@ import {
   ResponsiveContainer,
 } from "recharts";
 
-import MedicineStock from "../components/MedicineStock";
-import DrugLicence from "../components/DrugLicence";
-import ExpiryAlerts from "./ExpiryAlerts";
-import StoreProfile from "./StoreProfile";
+import MedicineStock from "../components/MedicineStock.jsx";
+import DrugLicence from "../components/DrugLicence.jsx";
+import ExpiryAlerts from "./ExpiryAlerts.jsx";
+import StoreProfile from "./StoreProfile.jsx";
 
-import { useLanguage } from "../context/LanguageContext";
+import { useLanguage } from "../context/LanguageContext.jsx";
 
 // ================= DEMO GRAPH DATA =================
 

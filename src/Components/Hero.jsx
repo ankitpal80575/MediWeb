@@ -16,7 +16,7 @@ import {
   Store,
 } from "lucide-react";
 
-import { useLanguage } from "../context/LanguageContext";
+import { useLanguage } from "../context/LanguageContext.jsx";
 
 export default function Hero({ phone = "" }) {
 

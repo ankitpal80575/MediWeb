@@ -14,7 +14,7 @@ import {
   Building2,
 } from "lucide-react";
 
-import { useLanguage } from "../context/LanguageContext";
+import { useLanguage } from "../context/LanguageContext.jsx";
 
 const initialForm = {
   name: "",
